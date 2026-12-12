@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://ibaseasianpop.github.io/sitemap.xml
+Sitemap: https://ibaseasianpop.github.io/sitemap-images.xml
